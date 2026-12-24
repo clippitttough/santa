@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Santa tracker</title>
+<title>Tracking down Father Christmas!</title>
 <meta name="claude:search" content="A pretend live Santa tracker dashboard for a TV on Christmas Eve. Santa's sleigh flies between towns on a snowy UK map, with close-ups as presents parachute down, a giant fly-past, a countdown to Christmas, three children's stockings and two family houses showing how far away he is. Runs on its own; tap or press Enter and Santa says hello. Buttons change the size, full screen and bells. Also a Father Christmas map or NORAD-style tracker.">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -17,7 +17,7 @@ h1,h2,.now{font-family:"Berkshire Swash",Georgia,serif;font-weight:400;margin:0;
 #mapbox{position:absolute;left:0;top:0;right:34rem;bottom:0;background:#0f4550;overflow:hidden}
 #map,#snow{position:absolute;left:0;top:0;width:100%;height:100%}
 #info{position:absolute;left:3rem;top:6.2rem;width:25rem}
-h1{font-size:3.5rem}
+h1{font-size:3rem}h1 span{white-space:nowrap}
 .now{font-size:2.5rem;color:#ffd98a;margin-top:2.6rem;min-height:5.4rem}
 #eta{font-size:1.35rem;margin:.6rem 0 0}
 .bar{height:.7rem;border-radius:1rem;background:#0a2f38;margin-top:1rem;overflow:hidden;width:21rem}
@@ -59,7 +59,7 @@ dl{margin:2.2rem 0 0}dt{font-size:1.1rem;color:#b9dcd8}dd{margin:0 0 1rem;font-s
 #probe{position:fixed;visibility:hidden;width:0;height:0;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
 .cut #info{left:calc(var(--L) + 1.8rem);top:calc(var(--T) + 1.4rem)}.cut #elf{left:calc(var(--L) + 1.8rem);bottom:2.4rem}
 .cut #shade{width:calc(var(--L) + 32rem)}.cut #side{width:calc(var(--R) + 34rem)}.cut #mapbox{right:calc(var(--R) + 34rem)}
-.cut .now{margin-top:1.6rem}.cut dl{margin-top:1.6rem}
+.cut h1{font-size:2.7rem}.cut .now{margin-top:.9rem;font-size:2.2rem;min-height:4.8rem}.cut dl{margin-top:.8rem}.cut dd{margin-bottom:.5rem}
 .cut #kids{padding:calc(var(--T) + .2rem) calc(var(--R) + 1.5rem) .6rem 1.5rem}.cut #kids br{display:none}.cut #kids h2{font-size:2.45rem;white-space:nowrap}
 .cut #kids svg{flex:1 1 0;min-height:0;margin-top:.3rem}.cut #count{margin-top:.1rem}
 .cut #homes{height:24rem;padding:1rem calc(var(--R) + 1.5rem) 0 1.5rem}.cut #kids{bottom:24rem}.cut #pass{padding-right:calc(var(--R) + 1.5rem)}
@@ -93,7 +93,7 @@ dl{margin:2.2rem 0 0}dt{font-size:1.1rem;color:#b9dcd8}dd{margin:0 0 1rem;font-s
 <path fill="#a81b25" d="M-98 -20Q-86 -24 -82 -6H-36Q-22 -4 -18 -14Q-8 18 -28 20H-70Q-94 20 -98 -20Z"/><path fill="none" stroke="#ffc845" stroke-width="4" stroke-linecap="round" d="M-98 -20Q-86 -24 -82 -6H-36Q-22 -4 -18 -14M-68 20V29M-34 20V29M-92 30H-22Q-8 30 -8 18"/></g></g></g></g></g>
 <g id="lights"></g></svg>
 <div id="shade"></div>
-<div id="info"><h1>Where is Santa?</h1><div class="now" id="now">Finding the sleigh</div><p id="eta">&nbsp;</p><div class="bar"><i id="bar"></i></div>
+<div id="info"><h1>Tracking down <span>Father Christmas!</span></h1><div class="now" id="now">Finding the sleigh</div><p id="eta">&nbsp;</p><div class="bar"><i id="bar"></i></div>
 <dl><dt>Sleigh speed</dt><dd id="speed">0 mph</dd><dt>Presents still on the sleigh</dt><dd id="left">900,000</dd></dl></div>
 <div id="elf"><svg viewBox="0 0 120 148" aria-hidden="true"><path d="M20 148Q22 108 60 106T100 148z" fill="#1f5a45"/><path d="M40 108l20 16 20-16 4 12-24 18-24-18z" fill="#d22f35"/><path d="M26 74L4 58l8 26 18 6zM94 74l22-16-8 26-18 6z" fill="#eeb78f"/><circle cx="60" cy="76" r="35" fill="#f7cba6"/><path d="M22 66Q30 20 88 6 84 20 98 66 60 48 22 66z" fill="#2f8a5f"/><path d="M20 70Q60 46 100 70l-3-15Q60 34 23 55z" fill="#fff"/><circle cx="90" cy="9" r="8" fill="#ffc845"/><circle cx="47" cy="78" r="4.5" fill="#2a1712"/><circle cx="73" cy="78" r="4.5" fill="#2a1712"/><path d="M46 91q14 13 28 0" fill="none" stroke="#8c3b2a" stroke-width="4" stroke-linecap="round"/><circle cx="37" cy="90" r="6" fill="#ec8f7b"/><circle cx="83" cy="90" r="6" fill="#ec8f7b"/></svg><b>Message from the elves</b><span id="msg">Watching the skies.</span></div>
 </section>
